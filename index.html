@@ -29,11 +29,7 @@
 </style>
 </head>
 <body>
-<script>
-  // tries other likely file names if the first one isn't found
-  const others = ["images/flier.png", "images/IMG_5799.PNG", "images/IMG_5799.png"];
-  function nextImage(img) { if (others.length) img.src = others.shift(); }
-</script>
+
 <main>
   <img class="flier" src="images/flier.PNG" onerror="nextImage(this)" width="1200" height="1800"
        alt="Maya's Retro Ski Lodge, 6 to 9 pm, and Stella's Disco, 10 pm to late. Saturday, January 9th. Join us for one party or both!">
